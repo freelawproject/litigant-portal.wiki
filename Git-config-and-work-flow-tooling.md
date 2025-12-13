@@ -7,7 +7,7 @@ Git honors local directives over the global ones, and this fix works especially 
 
 In the root directory of the repo you want to use a different email for git blame/credit and email notifications:
 - Create a directory called `.git` (notice the leading dot)
-- a file called `config` and manually add the directive below, using your own info of course, and be sure the email is associated with your GitHub profile as a backup email.
+- Create a file called `config` (no dot) in that directory and manually add the Git settings below. Use your own name and email of course, and be sure the email is associated with your GitHub profile as a backup email.
 
 ```bash
 [user]
