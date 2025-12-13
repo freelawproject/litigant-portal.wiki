@@ -1,6 +1,6 @@
 # Git is your friend
 
-As a new employee or contractor at Free Law Project, it's important to have your commits and notifications connected to your `you@free.law` email. This guide is for those who want to maintain a single GitHub handle, preserving their commit history and still achieve this requirement to have the proper notifications flow to their `free.law` email as expected. 
+As a new employee or contractor at Free Law Project, it's important to have your commits and notifications connected to your `you@free.law` email. This guide is for those who want to maintain a single GitHub handle, preserving their commit history and still achieve this requirement to have the proper notifications flow to their `free.law` email as expected.  
 A guide for folks who make a separate `free.law` GitHub handle can be found here(TBD).
 
 ## Easy Mode Git User overrides for Free Law Project commits
