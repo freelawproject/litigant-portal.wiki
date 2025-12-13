@@ -24,5 +24,5 @@ git config --local user.name "Your Name"
 git config --local user.email "you@yourdomain.com"
 ```
 
-# Config to allow a full default settings and aliases with FLP overrides based on a parent directory, `~work` in the example below
-
+## Config to allow a full default settings and aliases with FLP overrides based on a parent directory, `~work` in the example below
+<WIP>
