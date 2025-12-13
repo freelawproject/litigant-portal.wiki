@@ -15,13 +15,13 @@ In the root directory of the repo you want to use a different email for git blam
         email = you@yourdomain.com
 ```
 
-Alternatively you can execute these commands from the root of the FLP Repo in question and it will create the directory and config file for you. Make sure to double check it exists after these commands.
+Alternatively you can execute these commands from the root of the FLP Repo in question and it will create the directory and config file for you. Make sure to double check it exists after these commands as the `--local` flag here is important for success, otherwise it will set your global settings.
 
 ```bash
-git config --local user.name "Your Namer"
+git config --local user.name "Your Name"
 ```
 ```bash
-git config --local user.email "you@yourdomain.com
+git config --local user.email "you@yourdomain.com"
 ```
 
 # Config to allow a full default settings and aliases with FLP overrides based on a parent directory, `~work` in the example below
