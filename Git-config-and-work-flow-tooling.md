@@ -25,4 +25,25 @@ git config --local user.email "you@yourdomain.com"
 ```
 
 ## Config to allow a full default settings and aliases with FLP overrides based on a parent directory, `~work` in the example below
-<WIP>
+You're global git config will be something like this, with all your personal info.
+
+```bash
+[user]
+	name = mitch
+	email = mitch@gitfu.org 
+
+.... your preferences and settings here ....
+
+[includeIf "gitdir:~/work/"]
+	path = ~/.gitconfig-work
+```
+
+the bottom `[includeIF ...]` bit is the key here, this says any repos that are below `~/` aka my user home folder on mac/linux, override my `.gitconfig` settings with any settings in the `~/.gitconfig-work` file. 
+That file can be very simple and look like this, but could also override and other git config settings or aliases that you deem important.
+
+```bash
+[user]
+    email = mitch@free.law   
+```
+
+The combo of the `[includeIf]` in your global file, and the simple setting in your `work` Git config accomplishes the same thing as easy mode above, but for any repo that is now or will be in the `~work/` parent directory, without requiring manual edits to a local config file. Any other Git projects will still use only your global settings as expected. 
